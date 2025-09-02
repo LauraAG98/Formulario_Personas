@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\datos\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|solutionrelative:datos\\basedatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\datos\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|solutionrelative:datos\\conexiondb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|solutionrelative:principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|solutionrelative:principal\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{68382708-B0D5-4664-A9A6-953018791D57}|Logica\\Logica.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\logica\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68382708-B0D5-4664-A9A6-953018791D57}|Logica\\Logica.csproj|solutionrelative:logica\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\datos\\entities\\personasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D64561C0-4465-4485-BED0-7612E865A126}|Datos\\Datos.csproj|solutionrelative:datos\\entities\\personasentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|d:\\desktop\\adso\\5to trimestre\\arquitectura software\\capas\\formulario\\principal\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{54DD3F68-C2A0-4F28-9EA3-18D2D35210BA}|Principal\\Principal.csproj|solutionrelative:principal\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PersonasEntity.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\entities\\PersonasEntity.cs",
+              "RelativeDocumentMoniker": "Datos\\entities\\PersonasEntity.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\entities\\PersonasEntity.cs",
+              "RelativeToolTip": "Datos\\entities\\PersonasEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T12:15:26.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PersonaController.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Logica\\PersonaController.cs",
+              "RelativeDocumentMoniker": "Logica\\PersonaController.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Logica\\PersonaController.cs",
+              "RelativeToolTip": "Logica\\PersonaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAwwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:32:34.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BaseDatos.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\BaseDatos.cs",
+              "RelativeDocumentMoniker": "Datos\\BaseDatos.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\BaseDatos.cs",
+              "RelativeToolTip": "Datos\\BaseDatos.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:28:55.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConexionDB.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\ConexionDB.cs",
+              "RelativeDocumentMoniker": "Datos\\ConexionDB.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Datos\\ConexionDB.cs",
+              "RelativeToolTip": "Datos\\ConexionDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:17:18.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.cs",
+              "RelativeDocumentMoniker": "Principal\\Form1.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.cs",
+              "RelativeToolTip": "Principal\\Form1.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAIwFkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:15:25.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.cs",
+              "RelativeDocumentMoniker": "Principal\\Form1.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Principal\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:09:00.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Principal\\Form1.Designer.cs",
+              "ToolTip": "D:\\Desktop\\ADSO\\5to Trimestre\\Arquitectura Software\\Capas\\Formulario\\Principal\\Form1.Designer.cs",
+              "RelativeToolTip": "Principal\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T04:05:25.728Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

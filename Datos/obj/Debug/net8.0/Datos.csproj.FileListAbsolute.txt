@@ -1,0 +1,12 @@
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\bin\Debug\net8.0\Datos.deps.json
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\bin\Debug\net8.0\Datos.dll
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\bin\Debug\net8.0\Datos.pdb
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.csproj.AssemblyReference.cache
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.AssemblyInfoInputs.cache
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.AssemblyInfo.cs
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.csproj.CoreCompileInputs.cache
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.dll
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\refint\Datos.dll
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\Datos.pdb
+D:\Desktop\ADSO\5to Trimestre\Arquitectura Software\Capas\Formulario\Datos\obj\Debug\net8.0\ref\Datos.dll
